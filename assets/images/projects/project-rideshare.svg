@@ -1,0 +1,43 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#181433"/>
+      <stop offset="100%" stop-color="#0d1224"/>
+    </linearGradient>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c5cff"/>
+      <stop offset="100%" stop-color="#4f8cff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="960" cy="140" r="240" fill="#7c5cff" fill-opacity="0.12"/>
+  <circle cx="200" cy="560" r="200" fill="#4f8cff" fill-opacity="0.08"/>
+  <g transform="translate(120 130)">
+    <rect width="960" height="430" rx="18" fill="#171d38" stroke="#3a3566" stroke-width="2"/>
+    <rect x="0" y="0" width="960" height="56" rx="18" fill="#211d4a"/>
+    <rect x="0" y="38" width="960" height="18" fill="#211d4a"/>
+    <circle cx="32" cy="28" r="7" fill="#ff6b6b"/>
+    <circle cx="54" cy="28" r="7" fill="#feca57"/>
+    <circle cx="76" cy="28" r="7" fill="#5dd39e"/>
+    <text x="480" y="36" font-family="Arial, sans-serif" font-size="16" fill="#c9c2ff" text-anchor="middle">ridesharebd.app</text>
+    <rect x="40" y="96" width="560" height="290" rx="14" fill="#201d45"/>
+    <path d="M80 340 L160 260 L260 290 L360 200 L470 240 L560 150" fill="none" stroke="#7c5cff" stroke-width="4"/>
+    <circle cx="160" cy="260" r="6" fill="#22d3ee"/><circle cx="260" cy="290" r="6" fill="#22d3ee"/>
+    <circle cx="360" cy="200" r="6" fill="#22d3ee"/><circle cx="470" cy="240" r="6" fill="#22d3ee"/>
+    <rect x="90" y="140" width="180" height="70" rx="10" fill="#2a255a" stroke="#6d63b8"/>
+    <text x="110" y="170" font-family="Arial, sans-serif" font-size="13" fill="#d8d4ff">Pickup: Dhanmondi</text>
+    <text x="110" y="192" font-family="Arial, sans-serif" font-size="13" fill="#d8d4ff">Drop: Uttara</text>
+    <text x="320" y="130" font-family="Arial, sans-serif" font-size="22" fill="#efeaff">Book a Ride</text>
+    <rect x="630" y="96" width="290" height="290" rx="14" fill="#201d45"/>
+    <text x="660" y="140" font-family="Arial, sans-serif" font-size="20" fill="#efeaff">Ride Status</text>
+    <rect x="660" y="165" width="230" height="46" rx="10" fill="#2a255a"/>
+    <text x="680" y="194" font-family="Arial, sans-serif" font-size="14" fill="#8ef0c0">● Driver Assigned</text>
+    <rect x="660" y="225" width="230" height="46" rx="10" fill="#18153a"/>
+    <text x="680" y="254" font-family="Arial, sans-serif" font-size="14" fill="#bfb9e6">○ On the way</text>
+    <rect x="660" y="285" width="230" height="46" rx="10" fill="#18153a"/>
+    <text x="680" y="314" font-family="Arial, sans-serif" font-size="14" fill="#bfb9e6">○ Completed</text>
+    <rect x="660" y="345" width="230" height="26" rx="8" fill="url(#a)"/>
+  </g>
+  <text x="120" y="610" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#efeaff">RideShareBD – Web Application</text>
+  <text x="120" y="645" font-family="Arial, sans-serif" font-size="18" fill="#bfb9e6">Laravel / MySQL</text>
+</svg>

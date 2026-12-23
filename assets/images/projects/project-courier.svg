@@ -1,0 +1,44 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1f3a"/>
+      <stop offset="100%" stop-color="#0a1324"/>
+    </linearGradient>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4f8cff"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="980" cy="120" r="220" fill="#4f8cff" fill-opacity="0.1"/>
+  <circle cx="180" cy="560" r="180" fill="#22d3ee" fill-opacity="0.08"/>
+  <g transform="translate(120 140)">
+    <rect width="960" height="420" rx="18" fill="#142038" stroke="#2a3f66" stroke-width="2"/>
+    <rect x="0" y="0" width="960" height="56" rx="18" fill="#192a4a"/>
+    <rect x="0" y="38" width="960" height="18" fill="#192a4a"/>
+    <circle cx="32" cy="28" r="7" fill="#ff6b6b"/>
+    <circle cx="54" cy="28" r="7" fill="#feca57"/>
+    <circle cx="76" cy="28" r="7" fill="#5dd39e"/>
+    <text x="480" y="36" font-family="Arial, sans-serif" font-size="16" fill="#9fb3d9" text-anchor="middle">courier-service.app</text>
+    <rect x="40" y="96" width="260" height="280" rx="12" fill="#1b2e52"/>
+    <text x="170" y="140" font-family="Arial, sans-serif" font-size="18" fill="#d7e6ff" text-anchor="middle">Track Parcel</text>
+    <rect x="70" y="165" width="200" height="38" rx="8" fill="#0f1c33" stroke="#34527f"/>
+    <rect x="70" y="220" width="120" height="36" rx="8" fill="url(#a)"/>
+    <text x="130" y="244" font-family="Arial, sans-serif" font-size="14" fill="#fff" text-anchor="middle">Track Now</text>
+    <rect x="340" y="96" width="580" height="130" rx="12" fill="#1b2e52"/>
+    <text x="370" y="135" font-family="Arial, sans-serif" font-size="20" fill="#e8eefc">Shipment Dashboard</text>
+    <rect x="370" y="160" width="150" height="40" rx="8" fill="#0f1c33"/>
+    <rect x="540" y="160" width="150" height="40" rx="8" fill="#0f1c33"/>
+    <rect x="710" y="160" width="150" height="40" rx="8" fill="#0f1c33"/>
+    <text x="445" y="186" font-family="Arial, sans-serif" font-size="14" fill="#7ee7a0" text-anchor="middle">Delivered 24</text>
+    <text x="615" y="186" font-family="Arial, sans-serif" font-size="14" fill="#7dc3ff" text-anchor="middle">In Transit 11</text>
+    <text x="785" y="186" font-family="Arial, sans-serif" font-size="14" fill="#f6c76e" text-anchor="middle">Pending 6</text>
+    <rect x="340" y="246" width="580" height="130" rx="12" fill="#1b2e52"/>
+    <text x="370" y="282" font-family="Arial, sans-serif" font-size="16" fill="#d7e6ff">Recent Bookings</text>
+    <rect x="370" y="300" width="520" height="14" rx="7" fill="#22385f"/>
+    <rect x="370" y="326" width="420" height="14" rx="7" fill="#22385f"/>
+    <rect x="370" y="352" width="470" height="14" rx="7" fill="#22385f"/>
+  </g>
+  <text x="120" y="610" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#e8eefc">Courier Service Web Application</text>
+  <text x="120" y="645" font-family="Arial, sans-serif" font-size="18" fill="#9fb3d9">PHP / React / MySQL</text>
+</svg>

@@ -1,0 +1,50 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f2230"/>
+      <stop offset="100%" stop-color="#0a141d"/>
+    </linearGradient>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#4f8cff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="980" cy="140" r="220" fill="#22d3ee" fill-opacity="0.1"/>
+  <g transform="translate(120 130)">
+    <rect width="960" height="430" rx="18" fill="#132431" stroke="#2c5566" stroke-width="2"/>
+    <rect x="0" y="0" width="960" height="56" rx="18" fill="#193140"/>
+    <rect x="0" y="38" width="960" height="18" fill="#193140"/>
+    <circle cx="32" cy="28" r="7" fill="#ff6b6b"/>
+    <circle cx="54" cy="28" r="7" fill="#feca57"/>
+    <circle cx="76" cy="28" r="7" fill="#5dd39e"/>
+    <text x="480" y="36" font-family="Arial, sans-serif" font-size="16" fill="#bdefff" text-anchor="middle">task-manager.app</text>
+    <text x="60" y="110" font-family="Arial, sans-serif" font-size="24" fill="#eafaff">Task Management Dashboard</text>
+    <g transform="translate(60 140)">
+      <rect width="250" height="250" rx="12" fill="#193241"/>
+      <text x="20" y="34" font-family="Arial, sans-serif" font-size="15" fill="#9adff0">Pending</text>
+      <rect x="16" y="55" width="218" height="52" rx="8" fill="#102733"/>
+      <text x="30" y="86" font-family="Arial, sans-serif" font-size="13" fill="#d9f3fb">Design landing page</text>
+      <rect x="16" y="118" width="218" height="52" rx="8" fill="#102733"/>
+      <text x="30" y="149" font-family="Arial, sans-serif" font-size="13" fill="#d9f3fb">Setup database</text>
+    </g>
+    <g transform="translate(355 140)">
+      <rect width="250" height="250" rx="12" fill="#193241"/>
+      <text x="20" y="34" font-family="Arial, sans-serif" font-size="15" fill="#9adff0">In Progress</text>
+      <rect x="16" y="55" width="218" height="52" rx="8" fill="#102733"/>
+      <text x="30" y="86" font-family="Arial, sans-serif" font-size="13" fill="#d9f3fb">API integration</text>
+      <rect x="16" y="118" width="218" height="52" rx="8" fill="#102733"/>
+      <rect x="30" y="142" width="140" height="6" rx="3" fill="url(#a)"/>
+    </g>
+    <g transform="translate(650 140)">
+      <rect width="250" height="250" rx="12" fill="#193241"/>
+      <text x="20" y="34" font-family="Arial, sans-serif" font-size="15" fill="#9adff0">Completed</text>
+      <rect x="16" y="55" width="218" height="52" rx="8" fill="#102733"/>
+      <text x="30" y="86" font-family="Arial, sans-serif" font-size="13" fill="#8ef0c0">✓ Auth module</text>
+      <rect x="16" y="118" width="218" height="52" rx="8" fill="#102733"/>
+      <text x="30" y="149" font-family="Arial, sans-serif" font-size="13" fill="#8ef0c0">✓ User roles</text>
+    </g>
+  </g>
+  <text x="120" y="610" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#eafaff">Task Management System</text>
+  <text x="120" y="645" font-family="Arial, sans-serif" font-size="18" fill="#bdefff">Laravel / Vue.js / MySQL</text>
+</svg>
