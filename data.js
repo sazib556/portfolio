@@ -59,7 +59,7 @@ const DEFAULT_PORTFOLIO_DATA = {
       category: "Web Application",
       description:
         "A ride-sharing platform with secure authentication, role-based access, and streamlined ride booking and management workflows.",
-      technologies: ["Laravel", "MySQL"],
+      technologies: ["React", "Laravel", "MySQL"],
       features: [
         "Secure user authentication",
         "Role-based access control",
